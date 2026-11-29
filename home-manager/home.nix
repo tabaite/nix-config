@@ -84,6 +84,8 @@
   xdg.configFile."ghostty/config".source = ./ghostty/config;
   xdg.configFile."fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
   xdg.configFile."helix".source = ./helix;
+  xdg.configFile."gtk-3.0/gtk.css".source = ./gtk-3.0/gtk.css;
+  xdg.configFile."gtk-4.0/gtk.css".source = ./gtk-4.0/gtk.css;
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
   home.stateVersion = "25.11";

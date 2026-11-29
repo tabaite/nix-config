@@ -140,6 +140,8 @@
     wl-clip-persist
     cliphist
 
+    nautilus
+
     fastfetch
 
     # !! MAINTAINERLESS !!
