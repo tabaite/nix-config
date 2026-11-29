@@ -32,12 +32,16 @@
     sof-firmware
     linux-firmware
   ];
-
-
-  # FUCK^2
-
-
-
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = true;
+    # may be unnecessary..?
+    # settings = {
+    #   General = {
+    #     Enable = "Source,Sink,Media,Socket";
+    #  };
+    # };
+  };
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
@@ -59,6 +63,16 @@
   services.xserver.xkb = {
     layout = "us";
     variant = "";
+  };
+  services.tuned.enable = true;
+  services.blueman.enable = true;
+  security.rtkit.enable = true;
+  services.pipewire = {
+    enable = true; # may already be enabled
+    alsa.enable = true;
+    alsa.support32Bit = true;
+    pulse.enable = true;
+    jack.enable = true; # might not be useful but what the hell sure
   };
 
   nixpkgs = {
@@ -109,8 +123,6 @@
     };
   };
 
-  services.tuned.enable = true;
-
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   # we can't install any packages until we deal with wifi :/
@@ -123,6 +135,11 @@
 
     # dude idk
     nil
+
+    # !! MAINTAINERLESS !!
+    networkmanagerapplet
+    blueman
+
 
     swaybg
     fish
