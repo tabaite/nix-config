@@ -158,9 +158,10 @@
     zig
     zls
 
-    rustc
-    cargo
-    rust-analyzer
+    (with inputs.fenix.packages.${system}; combine [
+      latest.toolchain
+      targets.wasm32-wasip2.latest.rust-std
+    ])
 
     racket
 

@@ -23,6 +23,11 @@
 
     # flatpak
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
+
+    fenix = {
+      url = "github:nix-community/fenix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = {
@@ -30,6 +35,7 @@
     nixpkgs,
     home-manager,
     nix-flatpak,
+    fenix,
     ...
   } @ inputs: let
     # Supported systems for your flake packages, shell, etc.
