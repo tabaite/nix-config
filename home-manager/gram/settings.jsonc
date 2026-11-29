@@ -1,0 +1,26 @@
+// Gram settings
+//
+// For information on how to configure Gram, see the Gram
+// documentation: gram://docs/configuring-gram
+//
+// To see all of Gram's default settings without changing your
+// custom settings, run `gram: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "ui_font_family": "Lilex",
+  "buffer_font_family": "Lilex Nerd Font Mono",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Gram (Default)",
+    "dark": "Gram (Default)"
+  },
+  "base_keymap": "VSCode",
+  "helix_mode": true,
+  "ui_font_size": 13,
+  "buffer_font_size": 12,
+  "theme": {
+    "mode": "dark",
+    "light": "Melange Light",
+    "dark": "One Dark Transparent ++",
+  },
+}

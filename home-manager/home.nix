@@ -86,6 +86,7 @@
   # racket (raco fmt, language server)
   # codelldb (debug)
   xdg.configFile."gram/themes/transparent.json".source = ./gram/transparent.json;
+  xdg.configFile."gram/settings.jsonc".source = ./gram/settings.jsonc;
   xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
   xdg.configFile."waybar/config.jsonc".source = ./waybar/config.jsonc;
   xdg.configFile."waybar/style.css".source = ./waybar/style.css;
@@ -94,15 +95,8 @@
   xdg.configFile."helix".source = ./helix;
   xdg.configFile."gtk-3.0/gtk.css".source = ./gtk-3.0/gtk.css;
   xdg.configFile."gtk-4.0/gtk.css".source = ./gtk-4.0/gtk.css;
-
-  xdg.desktopEntries = {
-    vesktop = {
-      name = "Vesktop";
-      comment = "Discord but better";
-      exec = "flatpak run dev.vencord.Vesktop";
-      terminal = false;
-    };
-  };
+  xdg.configFile."fish".source = ./fish;
+  xdg.configFile."starship.toml".source = ./starship/catppuccin-powerline.toml;
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
   home.stateVersion = "25.11";

@@ -180,6 +180,7 @@
     swaylock
     swaybg
     fish
+    starship
     fuzzel
     ghostty
     waybar
