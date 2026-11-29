@@ -70,6 +70,7 @@
   xdg.configFile."waybar/style.css".source = ./waybar/style.css;
   xdg.configFile."ghostty/config".source = ./ghostty/config;
   xdg.configFile."fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
+  xdg.configFile."helix".source = ./helix;
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
   home.stateVersion = "25.11";

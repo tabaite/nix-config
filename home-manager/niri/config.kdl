@@ -18,6 +18,10 @@ blur {
     offset 3
 }
 
+cursor {
+    xcursor-size 30
+}
+
 input {
     keyboard {
         xkb {
