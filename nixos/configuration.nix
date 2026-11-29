@@ -24,6 +24,17 @@
     inputs.home-manager.nixosModules.home-manager
   ];
 
+
+  # FUCK
+  hardware.enableAllFirmware = true;
+  hardware.enableRedistributableFirmware = true;
+  hardware.firmware = with pkgs; [
+    sof-firmware
+    linux-firmware
+  ];
+
+
+
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
