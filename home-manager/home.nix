@@ -78,6 +78,14 @@
   };
 
   # config my stuff :3
+  # wow, this sucks:
+  # get extensions for:
+  # zig (zls)
+  # R (install languageserver)
+  # html (superhtml)
+  # racket (raco fmt, language server)
+  # codelldb (debug)
+  xdg.configFile."gram/themes/transparent.json".source = ./gram/transparent.json;
   xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
   xdg.configFile."waybar/config.jsonc".source = ./waybar/config.jsonc;
   xdg.configFile."waybar/style.css".source = ./waybar/style.css;

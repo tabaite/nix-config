@@ -142,6 +142,27 @@
     # dude idk
     nil
 
+    # NOT declarative but FUCK
+    gram
+
+    gcc
+    libclang
+    meson
+    ninja
+    lldb
+
+    R
+
+    superhtml
+
+    zig
+    zls
+
+    rustc
+    cargo
+
+    racket
+
     wl-clipboard
     wl-clip-persist
     cliphist
