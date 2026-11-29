@@ -140,7 +140,9 @@
     networkmanagerapplet
     blueman
 
+    pavucontrol
 
+    swaylock
     swaybg
     fish
     fuzzel

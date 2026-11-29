@@ -19,7 +19,7 @@ blur {
 }
 
 cursor {
-    xcursor-size 30
+    xcursor-size 14
 }
 
 input {
