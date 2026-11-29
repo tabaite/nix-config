@@ -130,6 +130,11 @@
     inputs.home-manager.packages.${pkgs.system}.default
   ];
 
+
+  # wow this really needs to be refactored
+  environment.etc."backgrounds/background.png".source = ../background.png;
+
+
   # AAAA
   programs.niri = {
     enable = true;

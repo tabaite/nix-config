@@ -261,8 +261,8 @@ layout {
 // See the binds section below for more spawn examples.
 
 // This line starts waybar, a commonly used bar for Wayland compositors.
-spawn-sh-at-startup "waybar-watch"
-spawn-sh-at-startup "swaybg -m fill -i '/usr/share/backgrounds/images/ogurin.png'"
+spawn-sh-at-startup "waybar"
+spawn-sh-at-startup "swaybg -m fill -i '/etc/backgrounds/background.png'"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
