@@ -109,6 +109,8 @@
     };
   };
 
+  services.tuned.enable = true;
+
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   # we can't install any packages until we deal with wifi :/
