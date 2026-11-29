@@ -16,7 +16,7 @@
     # inputs.nix-colors.homeManagerModules.default
 
     # You can also split up your configuration and import pieces of it here:
-    # ./nvim.nix
+    ./nil.nix
   ];
 
   nixpkgs = {
@@ -66,11 +66,6 @@
     };
   };
   programs.nix-ld.enable = true;
-
-
-
-
-
   
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
