@@ -160,6 +160,7 @@
 
     rustc
     cargo
+    rust-analyzer
 
     racket
 
