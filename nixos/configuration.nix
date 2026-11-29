@@ -132,7 +132,7 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   # we can't install any packages until we deal with wifi :/
-  environment.systemPackages = with pkgs; [
+  environment.systemPackages = (with pkgs; [
     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
     helix
     stow
@@ -141,9 +141,6 @@
 
     # dude idk
     nil
-
-    # NOT declarative but FUCK
-    gram
 
     clang
     meson
@@ -190,7 +187,9 @@
     waybar
     inputs.helium.packages.${pkgs.system}.default
     inputs.home-manager.packages.${pkgs.system}.default
-  ];
+  ]) ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
+    gram
+  ]);
 
   fonts.packages = with pkgs; [
     lilex
