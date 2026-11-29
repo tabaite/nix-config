@@ -119,7 +119,6 @@ output "eDP-1" {
     // so to put another output directly adjacent to it on the right, set its x to 1920.
     // If the position is unset or results in an overlap, the output is instead placed
     // automatically.
-    position x=576 y=1728
 }
 
 output "Philips Consumer Electronics Company PHL 288P6L 0x0000025A" {
@@ -128,7 +127,6 @@ output "Philips Consumer Electronics Company PHL 288P6L 0x0000025A" {
     // 3072x1728
     scale 1.25
     transform "normal"
-    position x=0 y=0
 }
 
 // Settings that influence how windows are positioned and sized.

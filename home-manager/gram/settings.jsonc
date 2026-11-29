@@ -23,4 +23,9 @@
     "light": "Melange Light",
     "dark": "One Dark Transparent ++",
   },
+  "terminal": {
+    "shell": {
+      "program": "fish",
+    },
+  },
 }
