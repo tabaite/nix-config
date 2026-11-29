@@ -176,6 +176,9 @@
     networkmanagerapplet
     blueman
 
+    kdePackages.okular
+    watchexec
+
     pavucontrol
 
     swaylock
