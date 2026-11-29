@@ -145,8 +145,7 @@
     # NOT declarative but FUCK
     gram
 
-    gcc
-    libclang
+    clang
     meson
     ninja
     lldb
@@ -212,6 +211,8 @@
   # wow this really needs to be refactored
   environment.etc."backgrounds/background.png".source = ../background.png;
 
+  # whoops
+  programs.nix-ld.enable = true;
 
   # AAAA
   programs.niri = {
