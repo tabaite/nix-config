@@ -34,6 +34,10 @@
   ];
 
 
+  # FUCK^2
+
+
+
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
@@ -121,11 +125,16 @@
     fish
     fuzzel
     ghostty
-    niri
     waybar
     inputs.helium.packages.${pkgs.system}.default
     inputs.home-manager.packages.${pkgs.system}.default
   ];
+
+  # AAAA
+  programs.niri = {
+    enable = true;
+    package = inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.niri;
+  };
 
   home-manager = {
     extraSpecialArgs = { inherit inputs; };
