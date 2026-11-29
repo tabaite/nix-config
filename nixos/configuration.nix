@@ -74,6 +74,12 @@
     pulse.enable = true;
     jack.enable = true; # might not be useful but what the hell sure
   };
+  services.flatpak = {
+    enable = true;
+    packages = [
+      { appId = "dev.vencord.Vesktop"; origin = "flathub"; }
+    ];
+  };
 
   nixpkgs = {
     # You can add overlays here

@@ -20,12 +20,16 @@
       url = "github:schembriaiden/helium-browser-nix-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # flatpak
+    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
   };
 
   outputs = {
     self,
     nixpkgs,
     home-manager,
+    nix-flatpak,
     ...
   } @ inputs: let
     # Supported systems for your flake packages, shell, etc.
@@ -62,6 +66,7 @@
       nixos = nixpkgs.lib.nixosSystem {
         specialArgs = {inherit inputs;};
         modules = [
+          nix-flatpak.nixosModules.nix-flatpak
           # > Our main nixos configuration file <
           ./nixos/configuration.nix
         ];
