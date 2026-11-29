@@ -122,12 +122,28 @@
     # dude idk
     nil
 
+    swaybg
     fish
     fuzzel
     ghostty
     waybar
     inputs.helium.packages.${pkgs.system}.default
     inputs.home-manager.packages.${pkgs.system}.default
+  ];
+
+  fonts.packages = with pkgs; [
+    lilex
+    nerd-fonts.lilex
+    twemoji-color-font
+    noto-fonts
+    noto-fonts-cjk-sans
+    noto-fonts-color-emoji
+    liberation_ttf
+    fira-code
+    fira-code-symbols
+    mplus-outline-fonts.githubRelease
+    dina-font
+    proggyfonts
   ];
 
 
