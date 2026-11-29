@@ -109,6 +109,8 @@
 
     ghostty
     niri
+    waybar
+    inputs.helium.packages.${pkgs.system}.default
     inputs.home-manager.packages.${pkgs.system}.default
   ];
 
