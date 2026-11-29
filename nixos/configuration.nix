@@ -103,6 +103,12 @@
     stow
     git
     wget
+
+    # dude idk
+    nil
+
+    ghostty
+    niri
     inputs.home-manager.packages.${pkgs.system}.default
   ];
 
