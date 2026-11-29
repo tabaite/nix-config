@@ -136,6 +136,12 @@
     # dude idk
     nil
 
+    wl-clipboard
+    wl-clip-persist
+    cliphist
+
+    fastfetch
+
     # !! MAINTAINERLESS !!
     networkmanagerapplet
     blueman

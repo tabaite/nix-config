@@ -63,6 +63,19 @@
     };
   };
 
+  dconf = {
+    enable = true;    
+    settings = {
+      "org/gnome/desktop/interface" = {
+        color-scheme = "prefer-dark";
+      };
+    };
+  };
+
+  gtk = {
+    enable = true;
+    colorScheme = "dark";
+  };
 
   # config my stuff :3
   xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
