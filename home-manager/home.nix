@@ -14,9 +14,6 @@
 
     # Or modules exported from other flakes (such as nix-colors):
     # inputs.nix-colors.homeManagerModules.default
-
-    # You can also split up your configuration and import pieces of it here:
-    ./nil.nix
   ];
 
   nixpkgs = {
@@ -66,6 +63,7 @@
     };
   };
   programs.nix-ld.enable = true;
+  programs.nil.enable = true;
   
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
