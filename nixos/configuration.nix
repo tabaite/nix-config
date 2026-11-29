@@ -107,6 +107,8 @@
     # dude idk
     nil
 
+    fish
+    fuzzel
     ghostty
     niri
     waybar

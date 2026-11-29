@@ -62,7 +62,14 @@
       };
     };
   };
-  
+
+
+  # config my stuff :3
+  xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
+  xdg.configFile."waybar/config.jsonc".source = ./waybar/config.jsonc;
+  xdg.configFile."waybar/style.css".source = ./waybar/style.css;
+  xdg.configFile."ghostty/config".source = ./ghostty/config;
+  xdg.configFile."fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
   home.stateVersion = "25.11";
