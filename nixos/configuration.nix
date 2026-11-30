@@ -209,6 +209,7 @@
 
   # wow this really needs to be refactored
   environment.etc."backgrounds/background.png".source = ../background.png;
+  environment.etc."timezone".text = config.time.timeZone;
 
   # whoops
   programs.nix-ld.enable = true;
