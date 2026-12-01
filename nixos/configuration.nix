@@ -6,7 +6,8 @@
   config,
   pkgs,
   ...
-}: {
+}:
+{
   # You can import other NixOS modules here
   imports = [
     # If you want to use modules your own flake exports (from modules/nixos):
@@ -23,7 +24,6 @@
     ./hardware-configuration.nix
     inputs.home-manager.nixosModules.home-manager
   ];
-
 
   # FUCK
   hardware.enableAllFirmware = true;
@@ -49,7 +49,6 @@
 
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
-
 
   # Enable networking
   networking.networkmanager.enable = true;
@@ -77,7 +76,10 @@
   services.flatpak = {
     enable = true;
     packages = [
-      { appId = "dev.vencord.Vesktop"; origin = "flathub"; }
+      {
+        appId = "dev.vencord.Vesktop";
+        origin = "flathub";
+      }
     ];
   };
 
@@ -125,71 +127,81 @@
       # initialPassword = "correcthorsebatterystaple";
       isNormalUser = true;
       description = "IT'S ME";
-      extraGroups = ["networkmanager" "wheel"];
+      extraGroups = [
+        "networkmanager"
+        "wheel"
+      ];
     };
   };
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   # we can't install any packages until we deal with wifi :/
-  environment.systemPackages = (with pkgs; [
-    vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
-    helix
-    stow
-    git
-    wget
+  environment.systemPackages =
+    (with pkgs; [
+      vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
+      helix
+      stow
+      git
+      wget
 
-    # dude idk
-    nil
+      # dude idk
+      nil
 
-    clang
-    meson
-    ninja
-    lldb
+      libclang
+      clang
+      meson
+      ninja
+      lldb
 
-    R
+      R
 
-    superhtml
+      superhtml
 
-    zig
-    zls
+      zig
+      zls
 
-    (with inputs.fenix.packages.${system}; combine [
-      latest.toolchain
-      targets.wasm32-wasip2.latest.rust-std
+      (
+        with inputs.fenix.packages.${system};
+        combine [
+          latest.toolchain
+          targets.wasm32-wasip2.latest.rust-std
+        ]
+      )
+
+      racket
+
+      wl-clipboard
+      wl-clip-persist
+      cliphist
+
+      nautilus
+
+      fastfetch
+
+      # !! MAINTAINERLESS !!
+      networkmanagerapplet
+      blueman
+
+      kdePackages.okular
+      watchexec
+
+      pavucontrol
+
+      swaylock
+      swaybg
+      fish
+      starship
+      fuzzel
+      ghostty
+      waybar
+      inputs.helium.packages.${pkgs.system}.default
+      inputs.home-manager.packages.${pkgs.system}.default
     ])
-
-    racket
-
-    wl-clipboard
-    wl-clip-persist
-    cliphist
-
-    nautilus
-
-    fastfetch
-
-    # !! MAINTAINERLESS !!
-    networkmanagerapplet
-    blueman
-
-    kdePackages.okular
-    watchexec
-
-    pavucontrol
-
-    swaylock
-    swaybg
-    fish
-    starship
-    fuzzel
-    ghostty
-    waybar
-    inputs.helium.packages.${pkgs.system}.default
-    inputs.home-manager.packages.${pkgs.system}.default
-  ]) ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
-    gram
-  ]);
+    ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
+      gram
+      mission-center
+    ]);
 
   fonts.packages = with pkgs; [
     lilex
@@ -205,7 +217,6 @@
     dina-font
     proggyfonts
   ];
-
 
   # wow this really needs to be refactored
   environment.etc."backgrounds/background.png".source = ../background.png;
