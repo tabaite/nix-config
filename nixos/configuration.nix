@@ -148,11 +148,15 @@
       # dude idk
       nil
 
-      libclang
-      clang
+      glibc
+      gcc
+      llvmPackages_latest.lldb
+      llvmPackages_latest.libllvm
+      llvmPackages_latest.libcxx
+      llvmPackages_latest.clang
+      llvmPackages_latest.clang-tools
       meson
       ninja
-      lldb
 
       R
 
