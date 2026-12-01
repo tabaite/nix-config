@@ -8,11 +8,14 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "ui_font_family": "Lilex",
-  "buffer_font_family": "Lilex Nerd Font Mono",
+  "buffer_font_family": "Lilex Nerd Font",
   "icon_theme": {
     "mode": "dark",
     "light": "Gram (Default)",
     "dark": "Gram (Default)"
+  },
+  "buffer_font_features": {
+    "calt": true,
   },
   "base_keymap": "VSCode",
   "helix_mode": true,
@@ -26,6 +29,9 @@
   "terminal": {
     "shell": {
       "program": "fish",
+    },
+    "font_features": {
+      "calt": true,
     },
   },
 }
