@@ -66,13 +66,27 @@
   services.tuned.enable = true;
   services.blueman.enable = true;
   security.rtkit.enable = true;
+
   services.pipewire = {
     enable = true; # may already be enabled
+    systemWide = true; # not recommended but i do not care
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
     jack.enable = true; # might not be useful but what the hell sure
   };
+  services.mpd = {
+    enable = true;
+    settings = {
+      audio_output = [
+        {
+          type = "pipewire";
+          name = "Pipewire in Pipewire trenchcoat";
+        }
+      ];
+    };
+  };
+
   services.flatpak = {
     enable = true;
     packages = [
@@ -111,7 +125,7 @@
   nix = {
     settings = {
       # Enable flakes and new 'nix' command
-      experimental-features = "flakes";
+      experimental-features = ["flakes" "nix-command"];
       # Opinionated: disable global registry
       flake-registry = "";
     };

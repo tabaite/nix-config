@@ -24,8 +24,8 @@
         "niri/window"
     ],
     "modules-right": [
-        "mpd",
         "pulseaudio",
+        "power-profiles-daemon",
         "battery",
         "battery#bat2",
         "clock",
