@@ -15,7 +15,7 @@ environment {
 
 blur {
     passes 2
-    offset 3
+    offset 2
 }
 
 cursor {
@@ -317,15 +317,17 @@ recent-windows {
 // Enable blur behind waybar.
 layer-rule {
     match namespace="^waybar$"
+    opacity 0.99
 
     background-effect {
         blur true
     }
 
     popups {
+        geometry-corner-radius 10
         opacity 0.99
         background-effect {
-            xray false
+            // xray false
             blur true
         }
     }
@@ -335,8 +337,10 @@ layer-rule {
 layer-rule {
     match namespace="^launcher$"
 
+    opacity 0.99
+    geometry-corner-radius 10
     background-effect {
-        xray false
+        // xray false
         blur true
     }
 }
