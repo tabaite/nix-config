@@ -69,22 +69,10 @@
 
   services.pipewire = {
     enable = true; # may already be enabled
-    systemWide = true; # not recommended but i do not care
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
     jack.enable = true; # might not be useful but what the hell sure
-  };
-  services.mpd = {
-    enable = true;
-    settings = {
-      audio_output = [
-        {
-          type = "pipewire";
-          name = "Pipewire in Pipewire trenchcoat";
-        }
-      ];
-    };
   };
 
   services.flatpak = {
