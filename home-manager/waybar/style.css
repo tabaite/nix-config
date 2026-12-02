@@ -110,17 +110,18 @@ window#waybar.solo #window {
 
 /* Actual applet/module menu */
 tooltip,
-tooltip label,
 #tray menu {
     border: none;
     box-shadow: none;
     background-color: rgba(0, 0, 0, 0.6) /* rgb(80, 80, 80) */;
-}
-tooltip,
-tooltip label {
     padding: 0;
 }
-
+tooltip label {    
+    border-radius: 12px;
+    background-color: transparent; /* THIS fixes the darker text box */
+    color: #ffffff;
+    padding: 3px 6px; /* Adjust this to make the tooltip look right */
+}
 
 /* If workspaces is the leftmost module, omit left margin */
 .modules-left > widget:first-child > #workspaces {

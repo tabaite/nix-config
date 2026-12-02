@@ -20,15 +20,13 @@
         "sway/mode",
     ],
     "modules-center": [
-        "sway/window",
-        "niri/window"
+        "clock",
     ],
     "modules-right": [
         "pulseaudio",
         "power-profiles-daemon",
         "battery",
         "battery#bat2",
-        "clock",
     ],
     // Modules configuration
     // "sway/workspaces": {
@@ -129,7 +127,12 @@
     },
     "clock": {
         // "timezone": "America/New_York",
-        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "calendar": {
+            "mode": "year",
+            "mode-mon-col": 3,
+            "on-scroll": 1
+        },
         "format-alt": "{:%Y-%m-%d}"
     },
     "cpu": {
