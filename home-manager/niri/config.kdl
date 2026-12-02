@@ -340,7 +340,7 @@ layer-rule {
     opacity 0.99
     geometry-corner-radius 10
     background-effect {
-        // xray false
+        xray false
         blur true
     }
 }
