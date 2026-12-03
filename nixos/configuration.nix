@@ -238,6 +238,29 @@
   programs.steam.enable = true;
   programs.gamemode.enable = true;
 
+  programs.ssh.hosts = {
+    tiramisu = {
+      order = 1;
+      User = "m228nguy";
+      HostName = "tiramisu.csclub.uwaterloo.ca";
+    };
+    powernap = {
+      order = 2;
+      User = "m228nguy";
+      HostName = "powernap.csclub.uwaterloo.ca";
+    };
+    hfcs = {
+      order = 3;
+      User = "m228nguy";
+      HostName = "hfcs.csclub.uwaterloo.ca";
+    };
+    cs = {
+      order = 4;
+      User = "m228nguy";
+      HostName = "cs.csclub.uwaterloo.ca";
+    };
+  };
+
   # AAAA
   programs.niri = {
     enable = true;
