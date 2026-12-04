@@ -6,7 +6,8 @@
   config,
   pkgs,
   ...
-}: {
+}:
+{
   # You can import other home-manager modules here
   imports = [
     # If you want to use modules your own flake exports (from modules/home-manager):
@@ -45,6 +46,12 @@
   home = {
     username = "minh";
     homeDirectory = "/home/minh";
+    pointerCursor = {
+      enable = true;
+      size = 24;
+      name = "catppuccin-latte-light-cursors";
+      package = pkgs.catppuccin-cursors.latteLight;
+    };
   };
 
   # Add stuff for your user as you see fit:
@@ -64,7 +71,7 @@
   };
 
   dconf = {
-    enable = true;    
+    enable = true;
     settings = {
       "org/gnome/desktop/interface" = {
         color-scheme = "prefer-dark";
