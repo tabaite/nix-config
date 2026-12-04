@@ -129,6 +129,12 @@ output "Philips Consumer Electronics Company PHL 288P6L 0x0000025A" {
     transform "normal"
 }
 
+output "ASUSTek COMPUTER INC VG249QML5A W1LMTF050515" {
+    mode "1920x1080@240.006"
+    transform "normal"
+}
+
+
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Layout
