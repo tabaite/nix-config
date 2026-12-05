@@ -198,6 +198,8 @@
 
       pavucontrol
 
+      qalculate-gtk
+
       swaylock
       swaybg
       fish
