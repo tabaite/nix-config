@@ -69,6 +69,12 @@
       };
     };
   };
+  programs.fish = {
+    enable = true;
+    shellAliases = {
+      nrs = "sudo nixos-rebuild switch --log-format internal-json --flake .#nixos |& nom --json";
+    };
+  };
 
   dconf = {
     enable = true;

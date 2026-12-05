@@ -207,6 +207,8 @@
       waybar
       inputs.helium.packages.${pkgs.system}.default
       inputs.home-manager.packages.${pkgs.system}.default
+      libreoffice
+      nix-output-monitor
     ])
     ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
       gram
