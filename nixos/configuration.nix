@@ -175,6 +175,8 @@
         ]
       )
 
+      krita
+
       racket
 
       wl-clipboard
