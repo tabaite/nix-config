@@ -200,6 +200,8 @@
 
       qalculate-gtk
 
+      brightnessctl
+
       swaylock
       swaybg
       fish
