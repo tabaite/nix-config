@@ -215,6 +215,7 @@
       nix-output-monitor
     ])
     ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
+      proton-vpn
       gram
       mission-center
     ]);
