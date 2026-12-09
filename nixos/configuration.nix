@@ -111,7 +111,14 @@
   };
 
   nix = {
+    # why did no one tell me this...
+    optimise = {
+      automatic = true;
+      persistent = true;
+      dates = [ "daily" ];
+    };
     settings = {
+      auto-optimise-store = true;
       # Enable flakes and new 'nix' command
       experimental-features = ["flakes" "nix-command"];
       # Opinionated: disable global registry
@@ -204,6 +211,7 @@
 
       brightnessctl
 
+      mpv
       swaylock
       swaybg
       fish
@@ -218,6 +226,9 @@
     ])
     ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
       proton-vpn
+      ani-cli
+      yt-dlp
+      deno
       gram
       mission-center
     ]);
