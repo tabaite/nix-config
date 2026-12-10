@@ -157,6 +157,8 @@
       # dude idk
       nil
 
+      blender
+
       glibc
       gcc
       llvmPackages_latest.lldb
@@ -210,6 +212,10 @@
       qalculate-gtk
 
       brightnessctl
+
+      (tetrio-desktop.override{ withTetrioPlus = true; })
+
+      unzip
 
       mpv
       swaylock
