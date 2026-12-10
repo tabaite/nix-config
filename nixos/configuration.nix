@@ -215,6 +215,8 @@
 
       (tetrio-desktop.override{ withTetrioPlus = true; })
 
+      ast-grep
+  
       unzip
 
       mpv
