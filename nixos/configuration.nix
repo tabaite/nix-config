@@ -231,9 +231,6 @@
       inputs.home-manager.packages.${pkgs.system}.default
       libreoffice
       nix-output-monitor
-
-      # libraries for development
-      notcurses.dev
     ])
     ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
       proton-vpn
