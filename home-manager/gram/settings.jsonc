@@ -12,7 +12,7 @@
   "icon_theme": {
     "mode": "dark",
     "light": "Gram (Default)",
-    "dark": "Gram (Default)"
+    "dark": "Catppuccin Mocha"
   },
   "buffer_font_features": {
     "calt": true,
@@ -24,7 +24,7 @@
   "theme": {
     "mode": "dark",
     "light": "Melange Light",
-    "dark": "One Dark Transparent ++",
+    "dark": "Catppuccin",
   },
   "terminal": {
     "shell": {

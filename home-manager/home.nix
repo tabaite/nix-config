@@ -50,7 +50,7 @@
       enable = true;
       size = 24;
       name = "catppuccin-latte-light-cursors";
-      package = pkgs.catppuccin-cursors.latteLight;
+      package = pkgs.catppuccin-cursors.mochaRosewater;
     };
   };
 
