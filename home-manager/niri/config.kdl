@@ -13,11 +13,6 @@ environment {
     GTK_IM_MODULE "simple"
 }
 
-blur {
-    passes 2
-    offset 2
-}
-
 cursor {
     xcursor-size 24
 }
@@ -192,8 +187,8 @@ layout {
         position "left"
         // place-within-column
         hide-when-single-tab
-        active-gradient  from="red" to="orange" angle=45 in="oklab" relative-to="workspace-view"
-        inactive-gradient from="#50505000" to="#808080" angle=45 in="oklch longer hue" relative-to="workspace-view"
+        active-color "#181825"
+        inactive-color "#cdd6f4"
     }
     // You can change how the focus ring looks.
     focus-ring {
@@ -209,8 +204,8 @@ layout {
         // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
         // Color of the ring on the active monitor.
-        active-gradient  from="#50505000" to="#7fc8ffbb" angle=0 in="oklch shorter hue"
-        inactive-gradient from="#50505000" to="#80808099" angle=0 in="oklch longer hue" relative-to="workspace-view"
+        active-gradient  from="#50505000" to="#f5e0dcff" angle=0 in="oklch shorter hue"
+        inactive-gradient from="#50505000" to="#f5e0dcff" angle=0 in="oklch longer hue" relative-to="workspace-view"
     }
 
     // You can enable drop shadows for windows.
@@ -320,68 +315,9 @@ recent-windows {
 
 // Layer rules let us do stuff to the launcher, bar, and other fun stuff.
 
-// Enable blur behind waybar.
-layer-rule {
-    match namespace="^waybar$"
-    opacity 0.99
-
-    background-effect {
-        blur true
-    }
-
-    popups {
-        geometry-corner-radius 10
-        opacity 0.99
-        background-effect {
-            // xray false
-            blur true
-        }
-    }
-}
-
-// Enable blur behind the fuzzel launcher.
-layer-rule {
-    match namespace="^launcher$"
-
-    opacity 0.99
-    geometry-corner-radius 10
-    background-effect {
-        xray false
-        blur true
-    }
-}
-
 // Window rules let you adjust behavior for individual windows.
 // Find more information on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Window-Rules
-
-window-rule {
-    match app-id=r#"^com\.mitchellh\.ghostty$"#
-    match app-id=r#"^org\.squidowl\.halloy$"#
-
-    background-effect {
-        blur true
-    }
-}
-
-window-rule {
-    match app-id=r#"^org\.gnome\.Nautilus$"#
-    match app-id=r#"^app\.liten\.Gram$"#
-    // FUCK YOU GNOME AND FUCK CSD
-    draw-border-with-background false
-
-    background-effect {
-        blur true
-    }
-}
-
-window-rule {
-    match app-id=r#"^thunar$"#
-
-    background-effect {
-        blur true
-    }
-}
 
 // Work around WezTerm's initial configure bug
 // by setting an empty default-column-width.
@@ -435,6 +371,8 @@ binds {
     // Mod-Shift-/, which is usually the same as Mod-?,
     // shows a list of important hotkeys.
     Mod+Shift+Slash { show-hotkey-overlay; }
+
+    Mod+Y hotkey-overlay-title="Toggle Waybar" { spawn-sh "fish -c 'kill -s SIGUSR1 $(pidof waybar)'"; }
 
     Mod+Shift+F23 hotkey-overlay-title="Copilot Key: idk" { show-hotkey-overlay; }
 

@@ -266,6 +266,7 @@
 
   # wow this really needs to be refactored
   environment.etc."backgrounds/background.png".source = ../background.png;
+  environment.etc."catppuccin/mocha.css".source = ../mocha.css;
   environment.etc."timezone".text = config.time.timeZone;
 
   # whoops

@@ -1,15 +1,17 @@
+@import "/etc/catppuccin/mocha.css";
+
 * {
     font-family: 'Lilex', 'Noto Sans Mono', 'Font Awesome 6 Free', 'Font Awesome 6 Brands', monospace;
 }
 
 .sidebar-pane,
 .floating-bar {
-    background-color: transparent;
+    background-color: @mantle;
 }
 
 .sidebar-pane,
 .view {
-    color: white;
+    color: @text;
 }
 
 .background
@@ -17,5 +19,5 @@
 .nautilus-window
 {
     font-size: 12px;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-color: @base;
 }

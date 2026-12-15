@@ -42,14 +42,25 @@
     };
   };
 
+  catppuccin = {
+    autoEnable = true;
+    accent = "rosewater";
+    flavor = "mocha";
+    cursors = {
+      enable = true;
+      accent = "rosewater";
+    };
+  };
+
   # TODO: Set your username
   home = {
+    backupFileExtension = "old";
     username = "minh";
     homeDirectory = "/home/minh";
     pointerCursor = {
       enable = true;
       size = 24;
-      name = "catppuccin-latte-light-cursors";
+      name = "catppuccin-mocha-rosewater-cursors";
       package = pkgs.catppuccin-cursors.mochaRosewater;
     };
   };
@@ -107,6 +118,7 @@
   xdg.configFile."ghostty/config".source = ./ghostty/config;
   xdg.configFile."fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
   xdg.configFile."helix".source = ./helix;
+
   xdg.configFile."gtk-3.0/gtk.css".source = ./gtk-3.0/gtk.css;
   xdg.configFile."gtk-4.0/gtk.css".source = ./gtk-4.0/gtk.css;
   xdg.configFile."fish".source = ./fish;

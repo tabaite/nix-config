@@ -1,185 +1,250 @@
-/* ~/.config/waybar/style.css */
-@import "./mocha.css";
+@import "/etc/catppuccin/mocha.css";
 
 * {
-  border: none;
-  border-radius: 0;
-  min-height: 0;
-  font-family: 'Lilex Nerd Font', 'Noto Sans Mono', 'Font Awesome 6 Free', 'Font Awesome 6 Brands', monospace;
-  font-size: 13px;
+    border-radius: 10px;
+    font-family: 'Lilex Nerd Font', 'Noto Sans Mono', 'Font Awesome 6 Free', 'Font Awesome 6 Brands', monospace;
+    font-size: 11px;
+    background-color: transparent;
 }
 
 window#waybar {
-  background-color: alpha(@base, 0.6);
-  padding: 10px;
-  transition-property: background-color;
-  transition-duration: 0.5s;
-  color: @text;
+    margin: 4px;
+    /* background-color: #2c323c; */
+    background-color: transparent;
+    color: #ffffff;
+    transition-property: background-color;
+    transition-duration: .5s;
 }
 
 window#waybar.hidden {
-  opacity: 0.5;
+    opacity: 0.2;
 }
 
-#workspaces {
+/*
+window#waybar.solo {
+    background-color: #FFFFFF;
+}
+*/
+
+window#waybar.termite {
+    background-color: #3F3F3F;
+}
+
+window#waybar.chromium {
+    background-color: #000000;
+    border: none;
+}
+
+button {
+    /* Use box-shadow instead of border so the text isn't offset */
+    /* box-shadow: inset 0 -3px transparent; */
+    /* Avoid rounded borders under each button name */
+    border-radius: 8px;
+}
+
+/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
+button:hover {
+    background: inherit;
+    box-shadow: none;
 }
 
 #workspaces button {
-  all: initial;
-  /* Remove GTK theme values (waybar #1351) */
-  min-width: 0;
-  /* Fix weird spacing in materia (waybar #450) */
-  box-shadow: inset 0 -3px transparent;
-  /* Use box-shadow instead of border so the text isn't offset */
-  padding: 6px 18px;
-  margin: 6px 3px;
-  border-radius: 3px;
-  background-color: alpha(@base, 0.9);
-  color: @text;
-}
-
-#workspaces button.active {
-  border-bottom: 3px solid @green;
+    padding: 0 5px;
+    background-color: transparent;
+    color: gray;
 }
 
 #workspaces button:hover {
-  box-shadow: inherit;
-  text-shadow: inherit;
-  background-color: @teal;
-  color: @base;
+    box-shadow: inherit;
+    text-shadow: inherit;
+    border: none;
+    outline: none;
+    padding: 0 3px;
+    background: transparent;
+    border: transparent;
+}
+
+#workspaces button.focused, #workspaces button.active {
+    color: white;
 }
 
 #workspaces button.urgent {
-  border-bottom: 3px solid @red;
+    background-color: @red;
 }
 
-#memory,
-#cpu,
-#custom-power,
-#custom-gamemode,
-#custom-tlp,
-#battery,
-#backlight,
-#wireplumber,
-#network,
+#mode {
+    background-color: #64727D;
+    /* box-shadow: inset 0 -3px #ffffff; */
+}
+
 #clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
 #tray,
-#custom-pixelbuds,
-#custom-anc,
-#custom-audio-output {
-  border-radius: 4px;
-  margin: 6px 3px;
-  padding: 6px 12px;
-  background-color: @base;
-  color: @text;
-}
-
-#custom-anc.anc-active {
-    color: @teal; 
-  	border-bottom: 3px solid @teal;
-}
-
-#custom-anc.anc-aware {
-    color: @yellow; 
-  	border-bottom: 3px solid @yellow;
-}
-
-#custom-anc.anc-off {
-    color: @text; 
-  	border-bottom: 3px solid @text;
-}
-
-#custom-anc.disconnected {
-}
-
-#custom-power,
-#custom-gamemode {
-  color: @red;
-  padding: 6px 12px 6px 10px;
-}
-
-#custom-tlp {
+#mode,
+#idle_inhibitor,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#window,
+#workspaces {
     padding: 0 10px;
-	min-width: 10px;
+    margin-bottom: 0px;
+    margin-left: 4px;
+    margin-right: 4px;
+    color: @text;
+    background-color: @base;
 }
 
-#custom-tlp.charging {
-    color: @teal; 
-  	border-bottom: 3px solid @teal;
+window#waybar.empty #window,
+window#waybar.solo #window {
+    color: transparent;
+    background-color: transparent;
 }
 
-#custom-tlp.bat {
-	color: @sapphire;
-  	border-bottom: 3px solid @sapphire;
+/* Actual applet/module menu */
+tooltip,
+#tray menu {
+    border: none;
+    box-shadow: none;
+    background-color: @base /* rgb(80, 80, 80) */;
+    padding: 0;
+}
+tooltip label {    
+    border-radius: 12px;
+    background-color: transparent; /* THIS fixes the darker text box */
+    color: #ffffff;
+    padding: 3px 6px; /* Adjust this to make the tooltip look right */
 }
 
-#custom-tlp.warning {
-    color: @yellow; 
-  	border-bottom: 3px solid @yellow;
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left > widget:first-child > #workspaces {
+    margin-left: 0;
 }
-
-#custom-tlp.critical {
-    color: @red; 
-  	border-bottom: 3px solid @red;
-	animation-name: blink;
-	animation-duration: 0.8s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
-	animation-direction: alternate;
+/* If workspaces is the rightmost module, omit right margin */
+.modules-right > widget:last-child {
+    margin-right: 0;
 }
 
 @keyframes blink {
-  to {
-    color: @yellow;
-  	border-bottom: 3px solid @yellow;
-    opacity: 0.6;
-  }
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
 }
 
-#memory,
-#cpu {
-  color: @maroon;
-  border-bottom: 3px solid @maroon;
+#power-profiles-daemon {
+    padding-right: 15px;
 }
 
-
-#backlight {
-  color: @mauve;
+#power-profiles-daemon.performance {
+    background-color: @red;
+    color: @text;
 }
 
-#wireplumber {
-  color: @mauve;
-  padding-right: 15px;
-  border-bottom: 3px solid @mauve;
+#power-profiles-daemon.balanced {
+    background-color: @blue;
+    color: @text;
 }
 
-#custom-audio-output {
-  color: @mauve;
-  border-bottom: 3px solid @mauve;
+#power-profiles-daemon.power-saver {
+    background-color: @green;
+    color: @text;
 }
 
-#network {
-  color: @mauve;
-  padding-right: 15px;
+label:focus {
+    background-color: #000000;
 }
 
-#clock {
-  font-family: JetBrainsMono Nerd Font;
-  color: @mauve;
+#custom-media {
+    background-color: #66cc99;
+    color: #2a5c45;
+    min-width: 100px;
 }
 
-tooltip {
-  border-radius: 8px;
-  padding: 15px;
-  background-color: @base;
+#tray > .passive {
+    -gtk-icon-effect: dim;
 }
 
-tooltip label {
-  padding: 5px;
-  background-color: @base;
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: @red;
 }
 
-#custom-pixelbuds.connected {
-    color: @teal; /* A pleasant green */
-    border-bottom: 3px solid @teal;
+#mpd {
+    background-color: #66cc99;
+    color: #2a5c45;
+}
+
+#mpd.disconnected {
+    background-color: #f53c3c;
+}
+
+#mpd.stopped {
+    background-color: #90b1b1;
+}
+
+#mpd.paused {
+    background-color: #51a37a;
+}
+
+#language {
+    background: #00b093;
+    color: #740864;
+    padding: 0 5px;
+    margin: 0 5px;
+    min-width: 16px;
+}
+
+#keyboard-state {
+    background: #97e1ad;
+    color: #000000;
+    padding: 0 0px;
+    margin: 0 5px;
+    min-width: 16px;
+}
+
+#keyboard-state > label {
+    padding: 0 5px;
+}
+
+#keyboard-state > label.locked {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad.empty {
+	background-color: transparent;
+}
+
+#privacy {
+    padding: 0;
+}
+
+#privacy-item {
+    padding: 0 5px;
+    color: white;
+}
+
+#privacy-item.screenshare {
+    background-color: #cf5700;
+}
+
+#privacy-item.audio-in {
+    background-color: #1ca000;
+}
+
+#privacy-item.audio-out {
+    background-color: #0069d4;
 }
