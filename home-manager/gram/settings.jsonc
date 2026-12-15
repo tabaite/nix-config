@@ -11,8 +11,8 @@
   "buffer_font_family": "Lilex Nerd Font",
   "icon_theme": {
     "mode": "dark",
-    "light": "Gram (Default)",
-    "dark": "Catppuccin Mocha"
+    "light": "Catppuccin Mocha Monochrome",
+    "dark": "Catppuccin Mocha Monochrome"
   },
   "buffer_font_features": {
     "calt": true,
