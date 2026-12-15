@@ -98,7 +98,9 @@
   # html (superhtml)
   # racket (raco fmt, language server)
   # codelldb (debug)
-  xdg.configFile."gram/themes/transparent.json".source = ./gram/transparent.json;
+  xdg.configFile."gram/themes".source = ./gram/themes;
+  xdg.configFile."gram/icon_themes".source = ./gram/icon_themes;
+  xdg.configFile."gram/icons".source = ./gram/icons;
   xdg.configFile."gram/settings.jsonc".source = ./gram/settings.jsonc;
   xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
   xdg.configFile."waybar/config.jsonc".source = ./waybar/config.jsonc;

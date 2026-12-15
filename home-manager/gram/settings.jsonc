@@ -24,7 +24,7 @@
   "theme": {
     "mode": "dark",
     "light": "Melange Light",
-    "dark": "Catppuccin",
+    "dark": "Catppuccin Mocha (rosewater)",
   },
   "terminal": {
     "shell": {
