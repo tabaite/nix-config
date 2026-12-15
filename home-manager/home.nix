@@ -103,8 +103,7 @@
   xdg.configFile."gram/icons".source = ./gram/icons;
   xdg.configFile."gram/settings.jsonc".source = ./gram/settings.jsonc;
   xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
-  xdg.configFile."waybar/config.jsonc".source = ./waybar/config.jsonc;
-  xdg.configFile."waybar/style.css".source = ./waybar/style.css;
+  xdg.configFile."waybar".source = ./waybar;
   xdg.configFile."ghostty/config".source = ./ghostty/config;
   xdg.configFile."fuzzel/fuzzel.ini".source = ./fuzzel/fuzzel.ini;
   xdg.configFile."helix".source = ./helix;

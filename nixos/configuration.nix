@@ -25,6 +25,12 @@
     inputs.home-manager.nixosModules.home-manager
   ];
 
+  catppuccin = {
+    autoEnable = true;
+    flavor = "mocha";
+    accent = "rosewater";
+  };
+
   # FUCK
   hardware.enableAllFirmware = true;
   hardware.enableRedistributableFirmware = true;
