@@ -219,6 +219,8 @@
   
       unzip
 
+      just
+
       mpv
       swaylock
       swaybg
@@ -298,7 +300,10 @@
   home-manager = {
     extraSpecialArgs = { inherit inputs; };
     users = {
-      minh = import ../home-manager/home.nix;
+      minh.imports = [
+        ../home-manager/home.nix
+        inputs.catppuccin.homeModules.catppuccin
+      ];
     };
   };
 

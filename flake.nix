@@ -28,6 +28,8 @@
       url = "github:nix-community/fenix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    catppuccin.url = "github:catppuccin/nix/release-26.11";
   };
 
   outputs = {
@@ -36,6 +38,7 @@
     home-manager,
     nix-flatpak,
     fenix,
+    catppuccin,
     ...
   } @ inputs: let
     # Supported systems for your flake packages, shell, etc.
@@ -75,6 +78,7 @@
           nix-flatpak.nixosModules.nix-flatpak
           # > Our main nixos configuration file <
           ./nixos/configuration.nix
+          catppuccin.nixosModules.catppuccin
         ];
       };
     };
