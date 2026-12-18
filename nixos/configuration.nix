@@ -238,6 +238,7 @@
       inputs.helium.packages.${pkgs.system}.default
       inputs.home-manager.packages.${pkgs.system}.default
       libreoffice
+      kanri
       nix-output-monitor
     ])
     ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
